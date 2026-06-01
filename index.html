@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Tailwind</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+        <!-- Sidebar -->
+        <aside class="w-64 bg-blue-600 text-white p-5">
+
+            <h2 class="text-2xl font-bold mb-8">
+                Dashboard
+            </h2>
+
+            <nav>
+                <ul class="space-y-4">
+
+                    <li>
+                        <a href="#" class="block p-2 rounded hover:bg-blue-500">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block p-2 rounded hover:bg-blue-500">
+                            Usuarios
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block p-2 rounded hover:bg-blue-500">
+                            Reportes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="block p-2 rounded hover:bg-blue-500">
+                            Configuración
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="flex-1 p-6">
+
+            <!-- Header -->
+            <div class="bg-white rounded-lg shadow p-4 mb-6">
+                <h1 class="text-3xl font-bold text-gray-700">
+                    Bienvenida, Yolanda
+                </h1>
+                <p class="text-gray-500">
+                    Panel de control principal
+                </p>
+            </div>
+
+            <!-- Tarjetas -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-gray-500">Usuarios</h3>
+                    <p class="text-3xl font-bold text-blue-600">
+                        250
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-gray-500">Ventas</h3>
+                    <p class="text-3xl font-bold text-green-600">
+                        1,500
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-gray-500">Proyectos</h3>
+                    <p class="text-3xl font-bold text-purple-600">
+                        35
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Tabla -->
+            <div class="bg-white rounded-lg shadow mt-8 p-6">
+
+                <h2 class="text-xl font-bold mb-4">
+                    Actividades Recientes
+                </h2>
+
+                <table class="w-full border-collapse">
+
+                    <thead>
+                        <tr class="bg-gray-200">
+                            <th class="p-3 text-left">Usuario</th>
+                            <th class="p-3 text-left">Acción</th>
+                            <th class="p-3 text-left">Fecha</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr class="border-b">
+                            <td class="p-3">Ana</td>
+                            <td class="p-3">Registró un proyecto</td>
+                            <td class="p-3">01/06/2026</td>
+                        </tr>
+
+                        <tr class="border-b">
+                            <td class="p-3">Luis</td>
+                            <td class="p-3">Actualizó datos</td>
+                            <td class="p-3">01/06/2026</td>
+                        </tr>
+
+                        <tr>
+                            <td class="p-3">María</td>
+                            <td class="p-3">Generó un reporte</td>
+                            <td class="p-3">01/06/2026</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
